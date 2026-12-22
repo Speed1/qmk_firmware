@@ -429,9 +429,9 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
              LT(_CFG,KC_ESCAPE), LT(_NUM,KC_SPC), LT(_NAV, KC_TAB),                                      KC_BSPC, LT(_SYM, KC_ENT), KC_DEL
     ),*/
     [_SYM] = LAYOUT_split_3x5_2(
-        LSFT(KC_LBRC) , LSFT(KC_7),   LSFT(KC_8),  LSFT(KC_QUOT), LSFT(KC_EQUAL),                          KC_GRAVE, LSFT(KC_6), LSFT(KC_COMMA), LSFT(KC_DOT), XXXXXXX,
-        KC_LBRC, LSFT(KC_4), LSFT(KC_2), KC_BACKSLASH, XXXXXXX,                                   KC_QUOTE, LSFT(KC_GRAVE), KC_SCLN, LSFT(KC_SCLN), XXXXXXX,
-        LSFT(KC_SLASH), LSFT(KC_1), RSFT(KC_5), LSFT(KC_3), LSFT(KC_BACKSLASH),                      RALT(KC_E), XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,
+        LSFT(KC_LBRC) , LSFT(KC_7),   LSFT(KC_8),  LSFT(KC_QUOT), LSFT(KC_EQUAL),                    LSFT(KC_6), KC_GRAVE, LSFT(KC_COMMA), LSFT(KC_DOT), XXXXXXX,
+        KC_LBRC, LSFT(KC_4), LSFT(KC_2), KC_BACKSLASH, XXXXXXX,                                      LSFT(KC_GRAVE), KC_QUOTE, KC_SCLN, LSFT(KC_SCLN), XXXXXXX,
+        LSFT(KC_SLASH), LSFT(KC_1), RSFT(KC_5), LSFT(KC_3), LSFT(KC_BACKSLASH),                      XXXXXXX, RALT(KC_E), XXXXXXX, XXXXXXX, XXXXXXX,
                 LSFT(KC_9), LSFT(KC_0),                                                        XXXXXXX, XXXXXXX
     ),
     [_NAV] = LAYOUT_split_3x5_2(
